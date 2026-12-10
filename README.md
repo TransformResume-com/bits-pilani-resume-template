@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/bits-pilani-resume-template?ref=github)
 
-![BITS Pilani Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a251f2-d041-73ff-ae22-5173a80490f8/1796766150459.webp)
+![BITS Pilani Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a251f2-d041-73ff-ae22-5173a80490f8/1796766150459.webp)
 
 [Download the sample PDF](bits-pilani-resume-template.pdf)
 
